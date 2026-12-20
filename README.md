@@ -1,0 +1,1 @@
+The project is a UAV with an elevon on each side and a rear-mounted motor. I am building it cuz I like drones and planes!
