@@ -1,8 +1,8 @@
 # Flying Wing UAV
 
-This UAV is a Flying Wing with a rear motor for thurst and two elvons to control the direction.
+This UAV is a Flying Wing with a rear motor for thrust and two elevons to control the direction.
 
-My last project was a FPV drone and I wanted to build a VTOL but while researching I realized this would be too advanced for me right now. I then came across the Flying Wing design and this is a lot simpler than a VTOL. The eventual goal with these projects is to build each of the 4 types of UAVs: Quadcopters, Flying Wings, Helicopter, VTOL. This project will also be a part of my portfolio when applying to colleges. 
+My last project was an FPV drone, and I wanted to build a VTOL, but while researching, I realized this would be too advanced for me right now. I then came across the Flying Wing design, and this is a lot simpler than a VTOL. The eventual goal with these projects is to build each of the 4 types of UAVs: Quadcopters, Flying Wings, Helicopters, VTOLs. This project will also be a part of my portfolio when applying to colleges. 
 
 ## Features
 - Custom PCB featuring an ESP32-C3 development board and a GY-521 IMU (gyroscope/accelerometer).
