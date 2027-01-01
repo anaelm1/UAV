@@ -15,6 +15,7 @@ My last project was an FPV drone, and I wanted to build a VTOL, but while resear
 The model was designed as multiple separate components and then assembled onto the foam body. Other than the main foam body, I made a battery Pod, Motor Mount, and the PCB mount. The sideway stabalizers also go downwards, acting like landing gears. With everything assembled, the design looks like this. 
 
 <img src="Assets/3drender.png" alt="Model" />
+<img src="Assets/3dfinal.png" alt="Model" />
 
 *Designed in Autodesk Fusion 360.*
 
